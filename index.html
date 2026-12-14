@@ -1,1 +1,644 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campaña enero 2027 Georgina</title>
+<meta name="robots" content="noindex, nofollow">
+<style>/*
+VOICE: cercana y clara, como una asesora que explica a su clienta; sin tecnicismos de marketing.
+IDEA: la campaña es un plan de trabajo listo para usar, del gancho a la visita y al expediente.
+PICTURE: las piezas reales de la campaña y las casas de Lander, grandes y tocables.
+COLOUR: verde de la marca de Georgina (#A6CE3A) como acento sobre carbón y papel claro; modo oscuro con los mismos acentos.
+TYPE: Bahnschrift/Segoe UI en títulos, como las piezas; Segoe UI/system-ui en el texto.
+LAYOUT: portada con conclusión y metas, luego secciones numeradas en el orden en que ella trabaja.
+*/
+:root{color-scheme:light dark;
+--verde:#A6CE3A;--oliva:light-dark(#5c751b,#b9dc5c);--carbon:light-dark(#1f2328,#eceff1);--gris:light-dark(#5f646b,#a9afb6);
+--fondo:light-dark(#f6f5f1,#15181b);--papel:light-dark(#ffffff,#1e2226);--suave:light-dark(#fbfaf7,#191c20);--linea:light-dark(#e2e0d9,#33383e);
+--tinte:light-dark(#eef4da,#2a3318);--wa:light-dark(#e0f3ea,#16302a);--wab:light-dark(#1d7a54,#4fc495);--vid:light-dark(#ece6f6,#2a2338);--vidb:light-dark(#6b4ca3,#a98bdc);
+--tar:light-dark(#fdeecf,#3a2e14);--tarb:light-dark(#b57a08,#e0aa3e);--con:light-dark(#f1f0ec,#24272b);--conb:light-dark(#9a978e,#7d8188);
+--tit:Bahnschrift,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+:root[data-theme="light"]{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--fondo);color:var(--carbon);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+a{color:var(--oliva)}
+img{max-width:100%}
+.portada-cab{background:#1f2328;color:#fff;border-bottom:6px solid var(--verde)}
+.portada-cab>div{max-width:1120px;margin:0 auto;padding:44px 20px 40px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:36px;align-items:center}
+.kicker{margin:0 0 10px;color:var(--verde);font:700 13px/1.3 var(--tit);letter-spacing:.08em;text-transform:uppercase}
+.portada-cab h1{margin:0 0 14px;font:700 clamp(30px,5vw,52px)/1.08 var(--tit);letter-spacing:-.01em;text-wrap:balance}
+.portada-cab .resumen{margin:0 0 22px;color:#d5d9dd;font-size:clamp(16px,2vw,19px);max-width:36em}
+.metas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 22px}
+.metas div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px}
+.metas b{display:block;font:700 28px/1.1 var(--tit);color:var(--verde)}.metas span{font-size:13px;color:#c9ced4;line-height:1.3;display:block}
+.acciones{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;text-decoration:none;font:700 15px/1 var(--tit);border-radius:99px;padding:13px 20px;background:var(--verde);color:#1f2328}
+.btn.sec{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.portada-cab figure{margin:0}.portada-cab figure img{width:100%;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.portada-cab figcaption{font-size:12px;color:#a9afb6;margin-top:8px;text-align:center}
+nav{position:sticky;top:0;z-index:5;background:var(--papel);border-bottom:1px solid var(--linea)}
+nav>div,main{max-width:1120px;margin:0 auto}
+nav>div{display:flex;gap:2px;overflow-x:auto;padding:8px 12px;scrollbar-width:thin}
+nav a{white-space:nowrap;padding:7px 12px;border-radius:99px;text-decoration:none;color:var(--carbon);font-size:14px;font-weight:600}
+nav a:hover,nav a:focus-visible{background:var(--verde);color:#1f2328}
+main{padding:8px 16px 60px}
+section{padding-top:44px}
+.sec-cab{margin:0 0 18px;padding-bottom:12px;border-bottom:3px solid var(--verde)}
+.sec-num{font:700 13px var(--tit);color:var(--oliva);letter-spacing:.08em}
+h2{font:700 clamp(24px,3.4vw,32px)/1.15 var(--tit);margin:2px 0 0}
+.sec-cab p{margin:6px 0 0;color:var(--gris)}
+h3{font:700 19px/1.3 var(--tit);margin:24px 0 10px}h4{margin:14px 0 6px;font-family:var(--tit)}
+.lead{font-size:17.5px;max-width:48em}
+.post,.desarrollo,.caja,.creditos article{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:20px;margin-bottom:18px;min-width:0}
+.post>h3,.caja>h3:first-child{margin-top:0}
+.tira{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;align-items:flex-start}
+.pieza{margin:0;flex:0 0 230px;max-width:78vw}.pieza.vertical{flex-basis:170px}.pieza.ancha{flex-basis:420px}
+.ampliar{all:unset;display:block;cursor:zoom-in;border-radius:8px}.ampliar:focus-visible{outline:3px solid var(--verde);outline-offset:2px}
+.pieza img{width:100%;display:block;border-radius:8px;border:1px solid var(--linea)}
+.pieza figcaption{display:flex;justify-content:space-between;gap:6px;font-size:12px;color:var(--gris);margin-top:6px;align-items:center}
+button{font:600 12.5px "Segoe UI",system-ui,sans-serif;background:var(--carbon);color:var(--papel);border:0;border-radius:7px;padding:7px 11px;cursor:pointer}
+button:hover{background:var(--oliva)}
+.copiable{position:relative;margin:8px 0 16px}
+.copiable button{position:absolute;top:8px;right:8px}
+.copiable button.hecho{background:var(--oliva)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--suave);color:var(--carbon);border:1px solid var(--linea);border-left:4px solid var(--verde);border-radius:8px;padding:44px 14px 14px;margin:0;font:14.5px/1.55 "Segoe UI",system-ui,sans-serif}
+.video{display:grid;grid-template-columns:190px minmax(0,1fr);gap:18px}.video>*{min-width:0}
+.tabla{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;background:var(--papel);font-size:14px}
+th,td{border:1px solid var(--linea);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--tinte)}
+code{background:var(--tinte);border-radius:4px;padding:1px 5px;font-size:.88em;overflow-wrap:anywhere}
+.checks{list-style:none;padding:0}.checks label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer}
+.checks input{margin-top:5px;accent-color:var(--oliva);width:18px;height:18px;flex:none}
+.checks input:checked+span{color:var(--gris);text-decoration:line-through}.checks .hecho input:checked+span{text-decoration:none;color:inherit}.checks .hecho label{cursor:default}
+.pasos{list-style:none;padding:0;margin:18px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;counter-reset:p}
+.pasos li{background:var(--papel);border:1px solid var(--linea);border-top:4px solid var(--verde);border-radius:12px;padding:14px;counter-increment:p}
+.pasos b{display:block;font-family:var(--tit);font-size:16px}.pasos b::before{content:counter(p) ". ";color:var(--oliva)}
+.pasos span{font-size:14px;color:var(--gris);line-height:1.45;display:block;margin-top:4px}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.dos>div{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:18px;min-width:0}.dos h3{margin-top:0}
+.barra{position:relative;padding:9px 12px;margin-bottom:8px;border-radius:8px;overflow:hidden;background:var(--suave);font-size:15px}
+.barra span{position:absolute;inset:0 auto 0 0;width:var(--w);min-width:8px;background:var(--verde);opacity:.35}
+.barra b{position:relative;font:700 20px var(--tit);margin-right:4px}
+.origen{display:grid;gap:8px}.origen div{display:flex;gap:12px;align-items:center;background:var(--suave);border-radius:8px;padding:9px 12px}
+.origen b{font:700 24px var(--tit);color:var(--oliva);min-width:34px}
+.palabras{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.palabras div{background:var(--papel);border:1px solid var(--linea);border-radius:12px;padding:14px;min-width:0}
+.palabras b{display:inline-block;font:700 15px var(--tit);letter-spacing:.04em;background:#1f2328;color:var(--verde);border-radius:6px;padding:4px 10px}
+.palabras small{display:block;font-weight:700;margin:8px 0 2px}.palabras span{font-size:14px;color:var(--gris);line-height:1.45;display:block}
+.semana{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.semana div{background:var(--tinte);border-radius:12px;padding:14px}.semana b{display:block;font-family:var(--tit)}.semana span{font-size:14.5px}
+.calendario{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dia{background:var(--papel);border:1px solid var(--linea);border-radius:10px;padding:6px;min-height:92px;min-width:0}
+.dia.libre{background:transparent}
+.num{font-size:12px;color:var(--gris);margin-bottom:4px}.num b{font-size:17px;color:var(--carbon)}
+.ev{display:block;text-decoration:none;color:var(--carbon);border-radius:7px;padding:5px 6px;margin-bottom:5px;font-size:11.5px;line-height:1.3;background:var(--tinte);border-left:4px solid var(--oliva);overflow-wrap:anywhere}
+.ev b,.ev small{display:block}.ev img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:5px;margin-bottom:4px;display:block}.ev img.ancha{aspect-ratio:auto;object-fit:contain}
+.ev.video{background:var(--vid);border-color:var(--vidb)}
+.ev.whatsapp{background:var(--wa);border-color:var(--wab)}
+.ev.tarea{background:var(--tar);border-color:var(--tarb)}
+.ev.contacto{background:var(--con);border-color:var(--conb)}
+.leyenda{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.leyenda .ev{margin:0}
+.creditos{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;align-items:start;margin-bottom:18px}
+.creditos article{margin:0}.creditos h3{margin-top:0}.creditos ul{padding-left:18px}.creditos li{margin-bottom:8px;font-size:14.5px}
+.est{display:inline-block;font-size:11px;font-weight:700;border-radius:99px;padding:1px 8px;margin-right:4px}
+.est.ok{background:#d8ecb0;color:#33440a}.est.hoy{background:#e3eef8;color:#1c4568}.est.rev{background:#fdeecf;color:#774f00}
+.fuentes{font-size:13px;color:var(--gris)}
+.portada{width:100%;border-radius:10px;display:block;aspect-ratio:1920/900;object-fit:cover}
+.desarrollo h3 small{font-weight:400;color:var(--gris);font-size:14px;margin-left:6px;font-family:"Segoe UI",system-ui,sans-serif}
+.modelos{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.modelo img{width:100%;border-radius:8px;display:block}.modelo h4{margin:8px 0 2px}.modelo ul{margin:0;padding-left:18px;font-size:13.5px}
+details.obregon{margin-top:8px}details.obregon>summary{font:700 18px/1.3 var(--tit);color:var(--carbon);margin:8px 0 16px}
+.aviso{background:var(--tar);border:1px solid var(--tarb);border-radius:10px;padding:12px 14px}
+.consejo{font-size:14px;color:var(--gris);margin:0 0 14px}
+details summary{cursor:pointer;font-weight:700;margin:16px 0;color:var(--oliva)}
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh}dialog::backdrop{background:rgba(0,0,0,.85)}
+dialog img{max-width:96vw;max-height:88vh;display:block;margin:0 auto;cursor:zoom-out}
+dialog p{color:#fff;text-align:center;font-size:13px;margin:8px 0 0}
+footer{text-align:center;color:var(--gris);font-size:13px;padding:24px 16px 32px;border-top:1px solid var(--linea)}
+@media (max-width:900px){.portada-cab>div{grid-template-columns:minmax(0,1fr)}.portada-cab figure{max-width:340px}.pasos{grid-template-columns:minmax(0,1fr)}.dos,.semana{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:820px){.calendario{grid-template-columns:minmax(0,1fr)}.dia.libre{display:none}.dia{min-height:0}.ev img{display:none}.video{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.metas{grid-template-columns:repeat(2,minmax(0,1fr))}.portada-cab>div{padding:32px 16px}.post,.caja,.desarrollo,.creditos article{padding:14px}}
+</style></head><body>
+<header class="portada-cab"><div>
+<div>
+<p class="kicker">Campaña orgánica · 4 al 31 de enero de 2027</p>
+<h1>Empieza 2027 revisando tu crédito</h1>
+<p class="resumen">Un mes de publicaciones y videos centrados en Navojoa para que la gente que piensa en casa nueva te escriba por WhatsApp, revise su crédito Infonavit o Fovissste contigo y venga a conocer la casa muestra.</p>
+<div class="metas"><div><b>15</b><span>conversaciones</span></div><div><b>8</b><span>precalificaciones</span></div><div><b>3</b><span>visitas</span></div><div><b>1</b><span>expediente</span></div></div>
+<div class="acciones"><a class="btn" href="#calendario">Ver el calendario</a><a class="btn sec" href="#publicaciones">Ver las publicaciones</a></div>
+</div>
+<figure><img src="img/P02_presentacion_1080x1350.jpg" alt="Publicación de presentación de Georgina Coronado"><figcaption>20 publicaciones en Facebook, Instagram, WhatsApp, TikTok y YouTube Shorts · 26 imágenes listas</figcaption></figure>
+</div></header>
+<nav aria-label="Secciones"><div><a href="#estrategia">Estrategia</a><a href="#preparacion">Preparación</a><a href="#calendario">Calendario</a><a href="#publicaciones">Publicaciones</a><a href="#videos">Videos</a><a href="#requisitos">Créditos 2027</a><a href="#indicadores">Medición</a></div></nav>
+<main>
+<section id="estrategia"><div class="sec-cab"><span class="sec-num">01</span><h2>Cómo funciona la campaña</h2><p>Primero se aclara qué crédito le toca a la persona y después se le invita a conocer la casa.</p></div>
+<p class="lead">La campaña se centra en <b>Navojoa</b>, tu mercado principal. Cada publicación termina con una <b>palabra clave</b> que la persona manda por WhatsApp o comenta; así sabes qué publicación la trajo. De ahí en adelante la atiendes como siempre.</p>
+<ol class="pasos">
+<li><b>Gancho</b><span>Una duda real: “¿no juntas los puntos?”, “¿esperas el sorteo?”, “¿sigues pagando renta?”</span></li>
+<li><b>Palabra clave</b><span>INFONAVIT, FOVI, CREDITO o CASA por WhatsApp o en comentarios (OBREGON solo el 15 de enero).</span></li>
+<li><b>Tu atención</b><span>Revisión de crédito, visita a la casa en Navojoa, también sábado o domingo, y expediente, como ya lo trabajas.</span></li>
+</ol>
+<div class="dos">
+<div><h3>Meta del mes</h3><div class="embudo"><div class="barra"><span style="--w:100%"></span><b>15</b> conversaciones por WhatsApp o comentarios</div><div class="barra"><span style="--w:53%"></span><b>8</b> precalificaciones revisadas</div><div class="barra"><span style="--w:20%"></span><b>3</b> visitas a la casa muestra en Navojoa</div><div class="barra"><span style="--w:7%"></span><b>1</b> expediente de crédito</div></div>
+<p class="fuentes">Metas supuestas: no hay datos anteriores. Enero sirve también para medirlas.</p></div>
+<div><h3>De dónde salen las conversaciones</h3><div class="origen">
+<div><b>9</b><span>Publicaciones y videos</span></div>
+<div><b>3</b><span>Estados de WhatsApp</span></div>
+<div><b>3</b><span>Grupos de Facebook de Navojoa</span></div></div>
+<p class="fuentes">Solo cuenta lo que trae la campaña; lo que consigas con tu cartera y tus recomendaciones se suma aparte.</p></div>
+</div>
+<h3>Las palabras clave</h3>
+<div class="palabras"><div><b>INFONAVIT</b><small>Empleados de empresa privada</small><span>Creen que no juntan los puntos. Revisamos su precalificación y se la explicamos en palabras claras.</span></div><div><b>FOVI</b><small>Maestros y personal federal</small><span>Creen que hay sorteo. Les explicamos qué cambia en Fovissste 2027 y qué casa puede entrar.</span></div><div><b>CREDITO</b><small>Quien no sabe qué le toca</small><span>Con tres preguntas ubicamos por dónde empezar, también si son dos ingresos.</span></div><div><b>CASA</b><small>Quien ya busca casa en Navojoa</small><span>Modelos de Misión Santa María IV y visita a la casa muestra. Es la prioridad del mes.</span></div><div><b>OBREGON</b><small>Quien busca en Cd. Obregón</small><span>Solo en la publicación del 15 de enero: Misión del Prado y San Marino.</span></div></div>
+<h3>Tu semana</h3>
+<div class="semana">
+<div><b>Lunes, miércoles y viernes</b><span>20 minutos: publicar lo del calendario.</span></div>
+<div><b>Todos los días</b><span>5 minutos: anotar de dónde llegó cada contacto (palabra clave y municipio).</span></div>
+</div>
+<details><summary>Ver el detalle: embudo y a quién le hablamos</summary><p><strong>Todas las cifras son supuestos.</strong> No hay datos históricos de las redes de Georgina. Enero sirve también para medirlos. La meta cuenta solo lo que traiga la campaña; lo que Georgina consiga con su cartera y sus recomendaciones se suma aparte.</p>
+<div class="tabla"><table><thead><tr><th>Paso</th><th>Meta al 31 de enero</th><th>Conversión supuesta</th></tr></thead><tbody><tr><td data-col="Paso">Conversaciones por WhatsApp o comentarios</td><td data-col="Meta al 31 de enero">15</td><td data-col="Conversión supuesta"></td></tr><tr><td data-col="Paso">Precalificaciones revisadas</td><td data-col="Meta al 31 de enero">8</td><td data-col="Conversión supuesta">1 de cada 2 conversaciones</td></tr><tr><td data-col="Paso">Visitas a la casa muestra en Navojoa</td><td data-col="Meta al 31 de enero">3</td><td data-col="Conversión supuesta">4 de cada 10 precalificaciones</td></tr><tr><td data-col="Paso">Expedientes de crédito iniciados</td><td data-col="Meta al 31 de enero">1</td><td data-col="Conversión supuesta">1 de cada 3 visitas</td></tr></tbody></table></div>
+<p>Reparto supuesto de las 15 conversaciones:</p>
+<div class="tabla"><table><thead><tr><th>Origen</th><th>Conversaciones</th></tr></thead><tbody><tr><td data-col="Origen">Publicaciones y videos</td><td data-col="Conversaciones">9</td></tr><tr><td data-col="Origen">Estados de WhatsApp</td><td data-col="Conversaciones">3</td></tr><tr><td data-col="Origen">Grupos de Facebook de Navojoa</td><td data-col="Conversaciones">3</td></tr></tbody></table></div>
+<p><strong>Tiempo estimado:</strong> lunes, miércoles y viernes, 20 minutos para publicar; diario, 5 minutos para anotar de dónde llegó cada contacto.</p>
+<p>Una venta puede tardar de 1 a 9 meses (estimado de la investigación). Los contactos de enero que no avancen se siguen en febrero.</p><h3>Personas, oferta y palabra clave</h3><p>El perfil de cada persona es hipótesis. Hay que validarlo con las preguntas que de verdad lleguen.</p>
+<div class="tabla"><table><thead><tr><th></th><th>Karla, 29 · empresa privada</th><th>Profe Martín, 42 · federal</th><th>Ana y Luis · no saben qué les toca</th></tr></thead><tbody><tr><td data-col="">Qué necesita</td><td data-col="Karla, 29 · empresa privada">Saber si califica y cuánto le descontarían</td><td data-col="Profe Martín, 42 · federal">Entender 2027 y si le alcanza</td><td data-col="Ana y Luis · no saben qué les toca">Saber por dónde empezar y si pueden sumar créditos</td></tr><tr><td data-col="">Qué la frena</td><td data-col="Karla, 29 · empresa privada">Cree que no junta puntos; miedo a que le cobren por gestiones</td><td data-col="Profe Martín, 42 · federal">Cree que hay sorteo o que el monto no alcanza</td><td data-col="Ana y Luis · no saben qué les toca">Confusión, gastos iniciales y miedo al rechazo</td></tr><tr><td data-col="">Propuesta de valor</td><td data-col="Karla, 29 · empresa privada">&quot;Revisamos tu precalificación y te explico el resultado en palabras claras.&quot;</td><td data-col="Profe Martín, 42 · federal">&quot;Te explico qué cambia en Fovissste 2027 y qué casa puede entrar con tu crédito.&quot;</td><td data-col="Ana y Luis · no saben qué les toca">&quot;Con tres preguntas ubicamos por dónde empezar.&quot;</td></tr><tr><td data-col="">Oferta de arranque</td><td data-col="Karla, 29 · empresa privada">Revisión de precalificación Infonavit (unos 20 minutos)</td><td data-col="Profe Martín, 42 · federal">Revisión de su ruta Fovissste (unos 20 minutos)</td><td data-col="Ana y Luis · no saben qué les toca">Guía de 3 preguntas por WhatsApp</td></tr><tr><td data-col="">Palabra clave</td><td data-col="Karla, 29 · empresa privada"><strong>INFONAVIT</strong></td><td data-col="Profe Martín, 42 · federal"><strong>FOVI</strong></td><td data-col="Ana y Luis · no saben qué les toca"><strong>CREDITO</strong></td></tr></tbody></table></div>
+<p>Dos palabras más para quien llega por la casa:</p>
+<div class="tabla"><table><thead><tr><th>Palabra</th><th>Para qué</th></tr></thead><tbody><tr><td data-col="Palabra"><strong>CASA</strong></td><td data-col="Para qué">Modelos y visita en Navojoa (Misión Santa María IV). Es la prioridad.</td></tr><tr><td data-col="Palabra"><strong>OBREGON</strong></td><td data-col="Para qué">Solo en la publicación del 15 de enero: modelos en Cd. Obregón (Misión del Prado y San Marino).</td></tr></tbody></table></div>
+<p>Las palabras van sin acentos. Si alguien escribe otra cosa, se contesta igual.</p></details></section>
+<section id="preparacion"><div class="sec-cab"><span class="sec-num">02</span><h2>Preparación antes del 4 de enero</h2><p>Cuentas, registro, videos y textos de perfil. La página recuerda lo que palomeaste en este dispositivo.</p></div><div class="caja"><ul class="checks"><li><label><input type="checkbox" data-k="c0"><span><strong>Crear las cuentas que falten:</strong> Instagram, TikTok y canal de YouTube.</span></label></li><li><label><input type="checkbox" data-k="c1"><span><strong>Hoja de registro</strong> con estas columnas: fecha, palabra clave, municipio y cómo se enteró. Nunca NSS ni contraseñas.</span></label></li><li><label><input type="checkbox" data-k="c2"><span><strong>Grabar los 4 videos en una sola tarde</strong> (ver Videos); el recorrido, en la casa muestra de Navojoa.</span></label></li><li><label><input type="checkbox" data-k="c3"><span><strong>Programar</strong> en Meta Business Suite las publicaciones de Facebook e Instagram.</span></label></li></ul>
+<h3>Textos de perfil</h3>
+<p>Facebook (información de la página). Cambiar cualquier frase como &quot;tramitamos todos los créditos&quot;:</p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Asesora Inmobiliaria Georgina Coronado Valenzuela. Orientación y acompañamiento para comprar casa nueva de Desarrollos Lander en Navojoa (también en Cd. Obregón), con Infonavit, Fovissste o crédito hipotecario.
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora · Tel. y WhatsApp 662 170 0208 · georginacoronado7@gmail.com
+Crédito sujeto a aprobación de la institución. Puedes tramitarlo directamente y sin costo.</pre></div>
+<p>Instagram y TikTok (biografía):</p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Georgina Coronado · Asesora Inmobiliaria
+Casas nuevas Lander en Navojoa
+WhatsApp 662 170 0208</pre></div>
+<p>Enlace del perfil: <code>https://wa.me/526621700208?text=CREDITO</code>. Si TikTok todavía no permite enlace, basta con el número en la biografía.</p>
+<p><strong>Publicación fijada</strong> (arriba en Facebook e Instagram todo el mes): P02, la presentación. Quien llegue al perfil por cualquier publicación ve primero quién eres y cómo escribirte.</p></div></section>
+<section id="calendario"><div class="sec-cab"><span class="sec-num">03</span><h2>Calendario de enero</h2><p>Toca cualquier día para ir a su imagen y su texto.</p></div><div class="leyenda"><span class="ev meta">Facebook e Instagram</span><span class="ev video">Video: TikTok, Reels, Shorts</span><span class="ev whatsapp">WhatsApp</span><span class="ev tarea">Revisión</span></div><div class="calendario"><div class="dia"><div class="num">Lun <b>4</b></div><a class="ev meta" href="#d-4"><img src="img/P01_portada-facebook_1640x624.jpg" alt="" loading="lazy" class="ancha"><span><b>12:00 · Facebook</b><small>Portada · P01</small></span></a><a class="ev meta" href="#d-4"><img src="img/P02_presentacion_1080x1350.jpg" alt="" loading="lazy"><span><b>13:00 · Facebook, Instagram</b><small>Imagen · P02</small></span></a><a class="ev whatsapp" href="#d-4"><img src="img/P02_presentacion_1080x1350.jpg" alt="" loading="lazy"><span><b>13:15 · WhatsApp</b><small>Estado · P02</small></span></a></div><div class="dia libre"><div class="num">Mar <b>5</b></div></div><div class="dia"><div class="num">Mié <b>6</b></div><a class="ev meta" href="#d-6"><img src="img/P03_infonavit-puntos_1080x1350.jpg" alt="" loading="lazy"><span><b>13:00 · Facebook, Instagram</b><small>Imagen · P03</small></span></a><a class="ev video" href="#v-1"><img src="img/P11_portada-video-puntos_1080x1920.jpg" alt="" loading="lazy"><span><b>19:30 · TikTok, Reels (IG y FB), Shorts, estado WA</b><small>Video V1 · P11</small></span></a></div><div class="dia libre"><div class="num">Jue <b>7</b></div></div><div class="dia"><div class="num">Vie <b>8</b></div><a class="ev meta" href="#d-8"><img src="img/P05_navojoa-santa-maria-iv_01_1080x1350.jpg" alt="" loading="lazy"><span><b>13:00 · Facebook, Instagram</b><small>Carrusel · P05</small></span></a><a class="ev whatsapp" href="#d-8"><img src="img/P10_visita-casa-muestra_1080x1920.jpg" alt="" loading="lazy"><span><b>19:30 · WhatsApp, historias IG y FB</b><small>Estado · P10</small></span></a></div><div class="dia libre"><div class="num">Sáb <b>9</b></div></div><div class="dia libre"><div class="num">Dom <b>10</b></div></div><div class="dia"><div class="num">Lun <b>11</b></div><a class="ev meta" href="#d-11"><img src="img/P04_fovissste-2027_01_1080x1350.jpg" alt="" loading="lazy"><span><b>13:00 · Facebook, Instagram</b><small>Carrusel · P04</small></span></a></div><div class="dia libre"><div class="num">Mar <b>12</b></div></div><div class="dia"><div class="num">Mié <b>13</b></div><a class="ev video" href="#v-2"><img src="img/P12_portada-video-fovissste_1080x1920.jpg" alt="" loading="lazy"><span><b>19:30 · TikTok, Reels, Shorts, estado WA</b><small>Video V2 · P12</small></span></a></div><div class="dia libre"><div class="num">Jue <b>14</b></div></div><div class="dia"><div class="num">Vie <b>15</b></div><a class="ev meta" href="#d-15"><img src="img/P06_obregon-modelos_01_1080x1350.jpg" alt="" loading="lazy"><span><b>13:00 · Facebook, Instagram</b><small>Carrusel · P06</small></span></a><a class="ev whatsapp" href="#d-15"><img src="img/P03_infonavit-puntos_1080x1350.jpg" alt="" loading="lazy"><span><b>19:30 · WhatsApp</b><small>Estado · P03</small></span></a></div><div class="dia libre"><div class="num">Sáb <b>16</b></div></div><div class="dia libre"><div class="num">Dom <b>17</b></div></div><div class="dia"><div class="num">Lun <b>18</b></div><a class="ev meta" href="#d-18"><img src="img/P07_que-credito-te-toca_1080x1350.jpg" alt="" loading="lazy"><span><b>13:00 · Facebook, Instagram, estado WA</b><small>Imagen · P07</small></span></a><a class="ev tarea" href="#indicadores"><span><b>18:00 · Corte de medio mes</b><small>Estadísticas y registro</small></span></a></div><div class="dia libre"><div class="num">Mar <b>19</b></div></div><div class="dia"><div class="num">Mié <b>20</b></div><a class="ev video" href="#v-3"><img src="img/P13_portada-video-casa-navojoa_1080x1920.jpg" alt="" loading="lazy"><span><b>19:30 · TikTok, Reels, Shorts, estado WA</b><small>Video V3 · P13</small></span></a></div><div class="dia libre"><div class="num">Jue <b>21</b></div></div><div class="dia"><div class="num">Vie <b>22</b></div><a class="ev meta" href="#d-22"><img src="img/P08_tramite-directo_1080x1350.jpg" alt="" loading="lazy"><span><b>13:00 · Facebook, Instagram</b><small>Imagen · P08</small></span></a><a class="ev whatsapp" href="#d-22"><img src="img/P10_visita-casa-muestra_1080x1920.jpg" alt="" loading="lazy"><span><b>19:30 · WhatsApp, historias</b><small>Estado · P10</small></span></a></div><div class="dia libre"><div class="num">Sáb <b>23</b></div></div><div class="dia libre"><div class="num">Dom <b>24</b></div></div><div class="dia"><div class="num">Lun <b>25</b></div><a class="ev meta" href="#d-25"><img src="img/P05_navojoa-santa-maria-iv_01_1080x1350.jpg" alt="" loading="lazy"><span><b>13:00 · Facebook, Instagram</b><small>Carrusel (segunda vuelta) · P05</small></span></a><a class="ev whatsapp" href="#d-25"><img src="img/P09_documentos_1080x1920.jpg" alt="" loading="lazy"><span><b>19:30 · WhatsApp, historias</b><small>Estado · P09</small></span></a></div><div class="dia libre"><div class="num">Mar <b>26</b></div></div><div class="dia"><div class="num">Mié <b>27</b></div><a class="ev video" href="#v-4"><img src="img/P14_portada-video-3-preguntas_1080x1920.jpg" alt="" loading="lazy"><span><b>19:30 · TikTok, Reels, Shorts, estado WA</b><small>Video V4 · P14</small></span></a></div><div class="dia libre"><div class="num">Jue <b>28</b></div></div><div class="dia"><div class="num">Vie <b>29</b></div><a class="ev meta" href="#d-29"><img src="img/P03_infonavit-puntos_1080x1350.jpg" alt="" loading="lazy"><span><b>13:00 · Facebook, Instagram</b><small>Imagen (segunda vuelta) · P03</small></span></a><a class="ev whatsapp" href="#d-29"><img src="img/P10_visita-casa-muestra_1080x1920.jpg" alt="" loading="lazy"><span><b>19:30 · WhatsApp, historias</b><small>Estado · P10</small></span></a></div><div class="dia libre"><div class="num">Sáb <b>30</b></div></div><div class="dia"><div class="num">Dom <b>31</b></div><a class="ev tarea" href="#indicadores"><span><b>18:00 · Cierre</b><small>Contar resultados</small></span></a></div></div><p class="fuentes">Hora de Sonora. Los horarios son un punto de partida: el 18 de enero se ajustan con tus propias estadísticas.</p></section>
+<section id="publicaciones"><div class="sec-cab"><span class="sec-num">04</span><h2>Publicaciones: imágenes y textos</h2></div><p class="consejo">Toca una imagen para verla grande; en el celular, mantenla presionada para guardarla. El botón “Copiar texto” copia el texto completo, con los datos legales del final, que no se quitan.</p><article class="post" id="d-4"><h3>4 de enero · P02 · Presentación</h3><div class="tira"><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P02_presentacion_1080x1350"><img src="img/P02_presentacion_1080x1350.jpg" alt="Pieza P02_presentacion_1080x1350" data-nombre="P02_presentacion_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>Publicación del 4</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza ancha">
+<button type="button" class="ampliar" aria-label="Ver grande: P01_portada-facebook_1640x624"><img src="img/P01_portada-facebook_1640x624.jpg" alt="Pieza P01_portada-facebook_1640x624" data-nombre="P01_portada-facebook_1640x624.jpg" loading="lazy"></button>
+<figcaption><span>Portada de Facebook</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div class="textos"><p><strong>Facebook</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿Este año sí dejas de pagar renta? Antes de descartarlo, revisa tu crédito: son unos 20 minutos por WhatsApp.
 
+Soy Georgina Coronado, asesora inmobiliaria en Navojoa. Te oriento sobre casas nuevas de Desarrollos Lander en Navojoa y sobre cómo revisar tu crédito Infonavit, Fovissste o hipotecario. Sin documentos ni contraseñas para empezar.
+
+Mándame la palabra CREDITO o coméntala aquí y te escribo.
+https://wa.me/526621700208?text=CREDITO
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+Tel. y WhatsApp 662 170 0208 · georginacoronado7@gmail.com
+Crédito sujeto a aprobación de la institución. Puedes tramitarlo directamente y sin costo; mi orientación es gratuita y opcional. No soy parte de Infonavit ni de Fovissste.
+
+#Navojoa #NavojoaSonora #CasaNueva #CreditoHipotecario #Sonora</pre></div>
+<p><strong>Instagram</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿Este año sí dejas de pagar renta?
+
+Soy Georgina Coronado, asesora inmobiliaria en Navojoa. Revisamos tu crédito en unos 20 minutos y conoces casas nuevas en Navojoa.
+
+Comenta CREDITO o mándalo por WhatsApp. Enlace en el perfil.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+662 170 0208 · georginacoronado7@gmail.com
+Crédito sujeto a aprobación de la institución. Puedes tramitarlo directamente y sin costo; mi orientación es gratuita y opcional.
+
+#Navojoa #NavojoaSonora #CasaNueva #CreditoHipotecario #Sonora</pre></div>
+<p><strong>Estado de WhatsApp</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿Este año sí es el de tu casa? Contéstame CREDITO y en unos 20 minutos revisamos por dónde empezar.</pre></div></div></article>
+<article class="post" id="d-6"><h3>6 de enero · P03 · Infonavit</h3><div class="tira"><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P03_infonavit-puntos_1080x1350"><img src="img/P03_infonavit-puntos_1080x1350.jpg" alt="Pieza P03_infonavit-puntos_1080x1350" data-nombre="P03_infonavit-puntos_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>Publicación del 6</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div class="textos"><p><strong>Facebook</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿Dejaste de preguntar porque &quot;no juntas los puntos&quot;?
+
+El director de Infonavit declaró en 2026 que ya no se piden los 1,080 puntos para el crédito hipotecario.
+
+Eso no significa que sea automático. Se sigue revisando tu precalificación, tu capacidad de pago, tu edad y el plazo, y la casa necesita avalúo. ¿Te preocupa el Buró? Infonavit informa que desde 2025 no cambia el monto que te puede prestar, salvo casos muy específicos.
+
+Antes de descartarlo, revisamos juntos tu precalificación. Tú entras a tu cuenta; yo te explico el resultado en palabras claras. Mándame INFONAVIT.
+https://wa.me/526621700208?text=INFONAVIT
+
+¿Conoces a alguien que dejó de intentarlo por los puntos? Compártele esto.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+Tel. y WhatsApp 662 170 0208 · georginacoronado7@gmail.com
+Información vigente a diciembre de 2026. Crédito sujeto a aprobación de la institución. Puedes tramitarlo directamente y sin costo; mi orientación es gratuita y opcional. No soy parte de Infonavit.
+
+#Navojoa #NavojoaSonora #Infonavit #CasaNueva #Sonora</pre></div>
+<p><strong>Instagram</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿&quot;No junto los puntos&quot;? Infonavit ha declarado que ya no se piden los 1,080.
+
+No es automático: se revisa tu precalificación, edad y capacidad de pago.
+
+Mándame INFONAVIT. Enlace en el perfil.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+662 170 0208 · georginacoronado7@gmail.com
+Vigente a diciembre de 2026. Crédito sujeto a aprobación. Puedes tramitarlo directamente y sin costo. No soy parte de Infonavit.
+
+#Navojoa #NavojoaSonora #Infonavit #CasaNueva #Sonora</pre></div></div></article>
+<article class="post" id="d-8"><h3>8 de enero · P05 · Casas en Navojoa</h3><div class="tira"><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P05_navojoa-santa-maria-iv_01_1080x1350"><img src="img/P05_navojoa-santa-maria-iv_01_1080x1350.jpg" alt="Pieza P05_navojoa-santa-maria-iv_01_1080x1350" data-nombre="P05_navojoa-santa-maria-iv_01_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P05 navojoa-santa-maria-iv 01</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P05_navojoa-santa-maria-iv_02_1080x1350"><img src="img/P05_navojoa-santa-maria-iv_02_1080x1350.jpg" alt="Pieza P05_navojoa-santa-maria-iv_02_1080x1350" data-nombre="P05_navojoa-santa-maria-iv_02_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P05 navojoa-santa-maria-iv 02</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P05_navojoa-santa-maria-iv_03_1080x1350"><img src="img/P05_navojoa-santa-maria-iv_03_1080x1350.jpg" alt="Pieza P05_navojoa-santa-maria-iv_03_1080x1350" data-nombre="P05_navojoa-santa-maria-iv_03_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P05 navojoa-santa-maria-iv 03</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P05_navojoa-santa-maria-iv_04_1080x1350"><img src="img/P05_navojoa-santa-maria-iv_04_1080x1350.jpg" alt="Pieza P05_navojoa-santa-maria-iv_04_1080x1350" data-nombre="P05_navojoa-santa-maria-iv_04_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P05 navojoa-santa-maria-iv 04</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P05_navojoa-santa-maria-iv_05_1080x1350"><img src="img/P05_navojoa-santa-maria-iv_05_1080x1350.jpg" alt="Pieza P05_navojoa-santa-maria-iv_05_1080x1350" data-nombre="P05_navojoa-santa-maria-iv_05_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P05 navojoa-santa-maria-iv 05</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza vertical">
+<button type="button" class="ampliar" aria-label="Ver grande: P10_visita-casa-muestra_1080x1920"><img src="img/P10_visita-casa-muestra_1080x1920.jpg" alt="Pieza P10_visita-casa-muestra_1080x1920" data-nombre="P10_visita-casa-muestra_1080x1920.jpg" loading="lazy"></button>
+<figcaption><span>Estado 19:30</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div class="textos"><p><strong>Facebook</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿Sigues pagando renta en Navojoa? Mira estas tres casas nuevas en Misión Santa María IV.
+
+Asturias: 2 plantas, 107.51 m² de construcción, 3 recámaras, vestidor y 2 ½ baños.
+Nueva Valencia: 2 plantas, 86.65 m², 2 recámaras, 1 ½ baños y estancia.
+Valencia: 2 plantas, 70.19 m², 2 recámaras y 1 ½ baños.
+
+El fraccionamiento anuncia privada con acceso controlado, vigilancia 24 horas, área de juegos y parque central.
+
+¿Cuál te gustaría conocer? Mándame CASA o comenta el nombre del modelo, y te propongo dos horarios para visitarla, también en fin de semana.
+https://wa.me/526621700208?text=CASA
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+Tel. y WhatsApp 662 170 0208 · georginacoronado7@gmail.com
+Imágenes ilustrativas. Características y disponibilidad sujetas a confirmación. Crédito sujeto a aprobación de la institución; puedes tramitarlo directamente y sin costo.
+
+#Navojoa #NavojoaSonora #CasasEnNavojoa #CasaNueva #Sonora</pre></div>
+<p><strong>Instagram</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿Sigues pagando renta en Navojoa? Desliza y compara tres casas nuevas en Misión Santa María IV: Asturias, Nueva Valencia y Valencia.
+
+Guarda la publicación y comenta CASA para agendar tu visita. Enlace en el perfil.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+662 170 0208 · georginacoronado7@gmail.com
+Imágenes ilustrativas. Características y disponibilidad sujetas a confirmación. Crédito sujeto a aprobación; puedes tramitarlo directamente y sin costo.
+
+#Navojoa #NavojoaSonora #CasasEnNavojoa #CasaNueva #Sonora</pre></div>
+<p><strong>Estado de WhatsApp (P10, 19:30; también el 22 y el 29)</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿Libre este fin de semana? Contéstame CASA y te aparto hora para conocer la casa en Navojoa. No necesitas llevar documentos.</pre></div></div></article>
+<article class="post" id="d-11"><h3>11 de enero · P04 · Fovissste</h3><div class="tira"><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P04_fovissste-2027_01_1080x1350"><img src="img/P04_fovissste-2027_01_1080x1350.jpg" alt="Pieza P04_fovissste-2027_01_1080x1350" data-nombre="P04_fovissste-2027_01_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P04 fovissste-2027 01</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P04_fovissste-2027_02_1080x1350"><img src="img/P04_fovissste-2027_02_1080x1350.jpg" alt="Pieza P04_fovissste-2027_02_1080x1350" data-nombre="P04_fovissste-2027_02_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P04 fovissste-2027 02</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P04_fovissste-2027_03_1080x1350"><img src="img/P04_fovissste-2027_03_1080x1350.jpg" alt="Pieza P04_fovissste-2027_03_1080x1350" data-nombre="P04_fovissste-2027_03_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P04 fovissste-2027 03</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P04_fovissste-2027_04_1080x1350"><img src="img/P04_fovissste-2027_04_1080x1350.jpg" alt="Pieza P04_fovissste-2027_04_1080x1350" data-nombre="P04_fovissste-2027_04_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P04 fovissste-2027 04</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P04_fovissste-2027_05_1080x1350"><img src="img/P04_fovissste-2027_05_1080x1350.jpg" alt="Pieza P04_fovissste-2027_05_1080x1350" data-nombre="P04_fovissste-2027_05_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P04 fovissste-2027 05</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div class="textos"><p><strong>Facebook</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Profe, ¿sigues esperando el sorteo? El crédito Mi Fovissste ya no funciona así.
+
+Maestras, maestros y personal federal: esto conviene saber en 2027.
+
+- El crédito Mi Fovissste se pide sin sorteo ni convocatoria.
+- Entre los requisitos: estar en activo, tener 18 meses de aportaciones (continuos o interrumpidos) y no tener en trámite pensión por invalidez o retiro.
+- Programa 2027: en créditos en pesos, la tasa será de 8%, 8.25% u 8.5% según tu puntuación, que toma en cuenta salario, buró y antigüedad. Su aplicación depende de que Fovissste actualice sus sistemas.
+- La casa debe estar terminada, con servicios y avalúo registrado.
+
+¿Tu plaza es federal o estatal? Cuéntame y lo revisamos: mándame FOVI.
+
+Comparte esto en el grupo de tu escuela: a más de un compañero le sirve.
+https://wa.me/526621700208?text=FOVI
+
+Fuente: fovissste.gob.mx y Diario Oficial de la Federación, 1 de diciembre de 2026.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+Tel. y WhatsApp 662 170 0208 · georginacoronado7@gmail.com
+Crédito sujeto a aprobación de la institución. Puedes tramitarlo directamente y sin costo; mi orientación es gratuita y opcional. No soy parte de Fovissste ni del ISSSTE.
+
+#Navojoa #NavojoaSonora #Fovissste #Maestros #CasaNueva</pre></div>
+<p><strong>Instagram</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Fovissste en 2027: sin sorteo ni convocatoria, con 18 meses de aportaciones entre los requisitos, y cambios en los créditos en pesos.
+
+Desliza y mándame FOVI. Enlace en el perfil.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+662 170 0208 · georginacoronado7@gmail.com
+Crédito sujeto a aprobación. Puedes tramitarlo directamente y sin costo. No soy parte de Fovissste ni del ISSSTE.
+
+#Navojoa #NavojoaSonora #Fovissste #Maestros #CasaNueva</pre></div></div></article>
+<article class="post" id="d-15"><h3>15 de enero · P06 · Casas en Cd. Obregón</h3><div class="tira"><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P06_obregon-modelos_01_1080x1350"><img src="img/P06_obregon-modelos_01_1080x1350.jpg" alt="Pieza P06_obregon-modelos_01_1080x1350" data-nombre="P06_obregon-modelos_01_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P06 obregon-modelos 01</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P06_obregon-modelos_02_1080x1350"><img src="img/P06_obregon-modelos_02_1080x1350.jpg" alt="Pieza P06_obregon-modelos_02_1080x1350" data-nombre="P06_obregon-modelos_02_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P06 obregon-modelos 02</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P06_obregon-modelos_03_1080x1350"><img src="img/P06_obregon-modelos_03_1080x1350.jpg" alt="Pieza P06_obregon-modelos_03_1080x1350" data-nombre="P06_obregon-modelos_03_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P06 obregon-modelos 03</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P06_obregon-modelos_04_1080x1350"><img src="img/P06_obregon-modelos_04_1080x1350.jpg" alt="Pieza P06_obregon-modelos_04_1080x1350" data-nombre="P06_obregon-modelos_04_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P06 obregon-modelos 04</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P06_obregon-modelos_05_1080x1350"><img src="img/P06_obregon-modelos_05_1080x1350.jpg" alt="Pieza P06_obregon-modelos_05_1080x1350" data-nombre="P06_obregon-modelos_05_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P06 obregon-modelos 05</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P03_infonavit-puntos_1080x1350"><img src="img/P03_infonavit-puntos_1080x1350.jpg" alt="Pieza P03_infonavit-puntos_1080x1350" data-nombre="P03_infonavit-puntos_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>Estado 19:30</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div class="textos"><p><strong>Facebook</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿Una planta, tres recámaras o cochera para dos autos? En Cd. Obregón hay casa nueva para cada familia:
+
+Aranza (Misión del Prado): 1 planta, 64.78 m², 3 recámaras y 1 ½ baños.
+Nueva Valencia Plus (Misión del Prado): 2 plantas, 87.68 m², 2 recámaras y 2 baños.
+Cantabria (San Marino): 2 plantas, 126.89 m² de construcción, 135 m² de terreno, 3 recámaras y cochera para 2 autos.
+
+Hay más modelos. Mándame OBREGON o comenta cuántas recámaras buscas, y te digo cuáles se acomodan.
+https://wa.me/526621700208?text=OBREGON
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+Tel. y WhatsApp 662 170 0208 · georginacoronado7@gmail.com
+Imágenes ilustrativas. Características y disponibilidad sujetas a confirmación. Crédito sujeto a aprobación de la institución; puedes tramitarlo directamente y sin costo.
+
+#CiudadObregon #Cajeme #CasasEnObregon #CasaNueva #Sonora</pre></div>
+<p><strong>Instagram</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Cd. Obregón: de una planta a cochera para dos autos. Desliza: Aranza, Nueva Valencia Plus y Cantabria.
+
+Mándame OBREGON. Enlace en el perfil.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+662 170 0208 · georginacoronado7@gmail.com
+Imágenes ilustrativas. Características y disponibilidad sujetas a confirmación. Crédito sujeto a aprobación; puedes tramitarlo directamente y sin costo.
+
+#CiudadObregon #Cajeme #CasasEnObregon #CasaNueva #Sonora</pre></div>
+<p><strong>Estado de WhatsApp (P03, 19:30)</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿Cayó la quincena y sigues pensando en tu casa? Contéstame INFONAVIT y revisamos tu precalificación.</pre></div></div></article>
+<article class="post" id="d-18"><h3>18 de enero · P07 · ¿Qué crédito te toca?</h3><div class="tira"><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P07_que-credito-te-toca_1080x1350"><img src="img/P07_que-credito-te-toca_1080x1350.jpg" alt="Pieza P07_que-credito-te-toca_1080x1350" data-nombre="P07_que-credito-te-toca_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P07 que-credito-te-toca</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div class="textos"><p><strong>Facebook</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿No sabes si te toca Infonavit, Fovissste o un crédito de banco?
+
+Empezamos con tres preguntas:
+1. ¿Dónde cotizas?
+2. ¿Cuánto ganas, aproximadamente?
+3. ¿Ya tienes casa o un crédito de vivienda?
+
+Si en tu casa hay dos ingresos, pregunta también por las opciones para combinar créditos.
+
+Mándame CREDITO o coméntalo aquí. Sin documentos ni contraseñas para empezar.
+
+Guárdalo para cuando lo platiques en casa.
+https://wa.me/526621700208?text=CREDITO
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+Tel. y WhatsApp 662 170 0208 · georginacoronado7@gmail.com
+Crédito sujeto a aprobación de la institución. Puedes tramitarlo directamente y sin costo; mi orientación es gratuita y opcional. No soy parte de Infonavit ni de Fovissste.
+
+#Navojoa #NavojoaSonora #CreditoHipotecario #CasaNueva #Sonora</pre></div>
+<p><strong>Instagram</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Tres preguntas para saber por dónde empezar: dónde cotizas, cuánto ganas y si ya tienes casa.
+
+Mándame CREDITO. Enlace en el perfil.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+662 170 0208 · georginacoronado7@gmail.com
+Crédito sujeto a aprobación. Puedes tramitarlo directamente y sin costo; mi orientación es gratuita y opcional.
+
+#Navojoa #NavojoaSonora #CreditoHipotecario #CasaNueva #Sonora</pre></div>
+<p><strong>Estado de WhatsApp</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿No sabes qué crédito te toca? Contéstame CREDITO. Son tres preguntas.</pre></div></div></article>
+<article class="post" id="d-22"><h3>22 de enero · P08 · Trámite directo</h3><div class="tira"><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P08_tramite-directo_1080x1350"><img src="img/P08_tramite-directo_1080x1350.jpg" alt="Pieza P08_tramite-directo_1080x1350" data-nombre="P08_tramite-directo_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P08 tramite-directo</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza vertical">
+<button type="button" class="ampliar" aria-label="Ver grande: P10_visita-casa-muestra_1080x1920"><img src="img/P10_visita-casa-muestra_1080x1920.jpg" alt="Pieza P10_visita-casa-muestra_1080x1920" data-nombre="P10_visita-casa-muestra_1080x1920.jpg" loading="lazy"></button>
+<figcaption><span>Estado 19:30</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div class="textos"><p><strong>Facebook</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Antes de dar un peso a alguien &quot;que te consigue el crédito&quot;, lee esto:
+
+- Tu crédito lo puedes tramitar directamente y sin costo.
+- Nadie puede asegurarte que te lo van a aprobar: lo decide la institución.
+- No compartas tus contraseñas de Mi Cuenta Infonavit ni de tu portal Fovissste.
+
+Yo te oriento para elegir casa y reunir tus papeles. Mi ayuda es gratuita y tú decides si la usas.
+
+¿Dudas? Mándame CREDITO.
+https://wa.me/526621700208?text=CREDITO
+
+Comparte esto con quien esté por comprar casa: le puede ahorrar un mal rato.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+Tel. y WhatsApp 662 170 0208 · georginacoronado7@gmail.com
+No soy parte de Infonavit, Fovissste ni del ISSSTE.
+
+#Navojoa #NavojoaSonora #Infonavit #Fovissste #CasaNueva</pre></div>
+<p><strong>Instagram</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Tu crédito lo puedes tramitar directamente y sin costo. No pagues a quien prometa aprobarlo y no compartas contraseñas.
+
+¿Dudas? Mándame CREDITO. Enlace en el perfil.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+662 170 0208 · georginacoronado7@gmail.com
+Mi orientación es gratuita y opcional. No soy parte de Infonavit ni de Fovissste.
+
+#Navojoa #NavojoaSonora #Infonavit #Fovissste #CasaNueva</pre></div></div></article>
+<article class="post" id="d-25"><h3>25 de enero · P05 segunda vuelta y P09</h3><div class="tira"><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P05_navojoa-santa-maria-iv_01_1080x1350"><img src="img/P05_navojoa-santa-maria-iv_01_1080x1350.jpg" alt="Pieza P05_navojoa-santa-maria-iv_01_1080x1350" data-nombre="P05_navojoa-santa-maria-iv_01_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P05 navojoa-santa-maria-iv 01</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P05_navojoa-santa-maria-iv_02_1080x1350"><img src="img/P05_navojoa-santa-maria-iv_02_1080x1350.jpg" alt="Pieza P05_navojoa-santa-maria-iv_02_1080x1350" data-nombre="P05_navojoa-santa-maria-iv_02_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P05 navojoa-santa-maria-iv 02</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P05_navojoa-santa-maria-iv_03_1080x1350"><img src="img/P05_navojoa-santa-maria-iv_03_1080x1350.jpg" alt="Pieza P05_navojoa-santa-maria-iv_03_1080x1350" data-nombre="P05_navojoa-santa-maria-iv_03_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P05 navojoa-santa-maria-iv 03</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P05_navojoa-santa-maria-iv_04_1080x1350"><img src="img/P05_navojoa-santa-maria-iv_04_1080x1350.jpg" alt="Pieza P05_navojoa-santa-maria-iv_04_1080x1350" data-nombre="P05_navojoa-santa-maria-iv_04_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P05 navojoa-santa-maria-iv 04</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P05_navojoa-santa-maria-iv_05_1080x1350"><img src="img/P05_navojoa-santa-maria-iv_05_1080x1350.jpg" alt="Pieza P05_navojoa-santa-maria-iv_05_1080x1350" data-nombre="P05_navojoa-santa-maria-iv_05_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>P05 navojoa-santa-maria-iv 05</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza vertical">
+<button type="button" class="ampliar" aria-label="Ver grande: P09_documentos_1080x1920"><img src="img/P09_documentos_1080x1920.jpg" alt="Pieza P09_documentos_1080x1920" data-nombre="P09_documentos_1080x1920.jpg" loading="lazy"></button>
+<figcaption><span>Estado 19:30</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div class="textos"><p><strong>Facebook</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿Cuántas recámaras necesita tu familia? De eso depende por dónde empezar a ver.
+
+En Misión Santa María IV, Navojoa: Valencia y Nueva Valencia tienen 2 recámaras; Asturias tiene 3 y vestidor.
+
+Mándame CASA con el número de recámaras que buscas.
+https://wa.me/526621700208?text=CASA
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+Tel. y WhatsApp 662 170 0208 · georginacoronado7@gmail.com
+Imágenes ilustrativas. Características y disponibilidad sujetas a confirmación. Crédito sujeto a aprobación de la institución; puedes tramitarlo directamente y sin costo.
+
+#Navojoa #NavojoaSonora #CasasEnNavojoa #CasaNueva #Sonora</pre></div>
+<p><strong>Instagram</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿2 o 3 recámaras? Compara los modelos en Navojoa y mándame CASA. Enlace en el perfil.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+662 170 0208 · georginacoronado7@gmail.com
+Imágenes ilustrativas. Características y disponibilidad sujetas a confirmación. Crédito sujeto a aprobación; puedes tramitarlo directamente y sin costo.
+
+#Navojoa #NavojoaSonora #CasasEnNavojoa #CasaNueva #Sonora</pre></div>
+<p><strong>Estado de WhatsApp (P09)</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Ve juntando estos tres papeles. Contéstame CREDITO y te digo cuáles más te tocan.</pre></div></div></article>
+<article class="post" id="d-29"><h3>29 de enero · P03 segunda vuelta</h3><div class="tira"><figure class="pieza">
+<button type="button" class="ampliar" aria-label="Ver grande: P03_infonavit-puntos_1080x1350"><img src="img/P03_infonavit-puntos_1080x1350.jpg" alt="Pieza P03_infonavit-puntos_1080x1350" data-nombre="P03_infonavit-puntos_1080x1350.jpg" loading="lazy"></button>
+<figcaption><span>Segunda vuelta</span><button type="button" class="bajar">Descargar</button></figcaption></figure><figure class="pieza vertical">
+<button type="button" class="ampliar" aria-label="Ver grande: P10_visita-casa-muestra_1080x1920"><img src="img/P10_visita-casa-muestra_1080x1920.jpg" alt="Pieza P10_visita-casa-muestra_1080x1920" data-nombre="P10_visita-casa-muestra_1080x1920.jpg" loading="lazy"></button>
+<figcaption><span>Estado 19:30</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div class="textos"><p><strong>Facebook</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Se acaba enero. Si &quot;revisar lo de mi casa&quot; estaba en tus propósitos, todavía alcanzas a empezarlo hoy.
+
+Mándame INFONAVIT y vemos tu precalificación. Si te queda bien, este fin de semana conoces la casa en Navojoa.
+https://wa.me/526621700208?text=INFONAVIT
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+Tel. y WhatsApp 662 170 0208 · georginacoronado7@gmail.com
+Crédito sujeto a aprobación de la institución. Puedes tramitarlo directamente y sin costo; mi orientación es gratuita y opcional. No soy parte de Infonavit.
+
+#Navojoa #NavojoaSonora #Infonavit #CasaNueva #Sonora</pre></div>
+<p><strong>Instagram</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Último fin de semana de enero. ¿Ya revisaste tu precalificación? Mándame INFONAVIT. Enlace en el perfil.
+
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora
+662 170 0208 · georginacoronado7@gmail.com
+Crédito sujeto a aprobación. Puedes tramitarlo directamente y sin costo. No soy parte de Infonavit.
+
+#Navojoa #NavojoaSonora #Infonavit #CasaNueva #Sonora</pre></div></div></article></section>
+<section id="videos"><div class="sec-cab"><span class="sec-num">05</span><h2>Videos: TikTok, Reels y YouTube Shorts</h2><p>Cuatro videos de menos de 30 segundos. Se graban en una sola tarde.</p></div><div class="caja"><p><strong>Cómo grabarlos sola</strong></p>
+<ul><li>Celular vertical, apoyado o en tripié, a la altura de los ojos.</li><li>De frente a una ventana, sin contraluz y sin ruido.</li><li>Una escena por toma. Se unen en CapCut o en el editor de Instagram.</li><li>El texto en pantalla se escribe en el editor, centrado y sin llegar a los bordes. Poner subtítulos.</li><li>Sin los logos oficiales de Infonavit, Fovissste ni ISSSTE (si se quiere marca, usar las portadas de video, que ya llevan el sello propio) y sin música con derechos fuera de la biblioteca de cada app.</li><li>Guardar el video sin marca de agua y subir el mismo archivo a cada red.</li></ul>
+<p><strong>Texto del estado de WhatsApp para cada video</strong></p>
+<div class="tabla"><table><thead><tr><th>Video</th><th>Texto del estado</th></tr></thead><tbody><tr><td data-col="Video">V1 (6-ene)</td><td data-col="Texto del estado">¿Te quedaste en &quot;no junto los puntos&quot;? Contéstame INFONAVIT.</td></tr><tr><td data-col="Video">V2 (13-ene)</td><td data-col="Texto del estado">¿Conoces a alguien con Fovissste? Compárteselo o contéstame FOVI.</td></tr><tr><td data-col="Video">V3 (20-ene)</td><td data-col="Texto del estado">Así es por dentro. ¿La quieres conocer? Contéstame CASA.</td></tr><tr><td data-col="Video">V4 (27-ene)</td><td data-col="Texto del estado">Tres preguntas y vemos por dónde empezar. Contéstame CREDITO.</td></tr></tbody></table></div></div><article class="post" id="v-ejemplo"><h3>Video ejemplo: así se vería el V1</h3><div class="video"><video src="video/V1_ejemplo_1080x1920.mp4" controls playsinline preload="metadata" style="width:100%;border-radius:12px;background:#111"></video><div><p>Es una maqueta para que veas el ritmo, los textos en pantalla y el cierre. Usa tu foto con distintos encuadres; en tu video vas tú hablando a cámara, con tu voz.</p><p>Sube el volumen: la narración es una voz de computadora de muestra, solo para que oigas el ritmo; en el video real hablas tú. La foto va a pantalla completa con tu cara al centro; los textos van arriba y los subtítulos abajo, sin taparte la cara. Las etiquetas de arriba dicen qué toma va en cada momento.</p></div></div></article><article class="post" id="v-1"><h3>V1 · 6 de enero · &quot;¿Te faltan puntos?&quot; · 26 s · Portada P11</h3><div class="video"><div class="tira"><figure class="pieza vertical">
+<button type="button" class="ampliar" aria-label="Ver grande: P11_portada-video-puntos_1080x1920"><img src="img/P11_portada-video-puntos_1080x1920.jpg" alt="Pieza P11_portada-video-puntos_1080x1920" data-nombre="P11_portada-video-puntos_1080x1920.jpg" loading="lazy"></button>
+<figcaption><span>Portada del video</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div><div class="tabla"><table><thead><tr><th>Tiempo</th><th>Qué se ve</th><th>Qué dices</th><th>Texto en pantalla</th></tr></thead><tbody><tr><td data-col="Tiempo">0–3 s</td><td data-col="Qué se ve">Tú, plano cercano</td><td data-col="Qué dices">&quot;¿Todavía crees que no juntas los puntos?&quot;</td><td data-col="Texto en pantalla">¿TE FALTAN PUNTOS?</td></tr><tr><td data-col="Tiempo">3–10 s</td><td data-col="Qué se ve">Tú</td><td data-col="Qué dices">&quot;El director de Infonavit declaró que ya no se piden los mil ochenta puntos.&quot;</td><td data-col="Texto en pantalla">Ya no se piden los 1,080 puntos* · *Declarado en 2026</td></tr><tr><td data-col="Tiempo">10–18 s</td><td data-col="Qué se ve">Tú, contando con los dedos</td><td data-col="Qué dices">&quot;Ojo: no es automático. Revisan tu precalificación, tu edad y tu capacidad de pago.&quot;</td><td data-col="Texto en pantalla">Precalificación · Edad · Capacidad de pago</td></tr><tr><td data-col="Tiempo">18–23 s</td><td data-col="Qué se ve">Tú con el celular en la mano</td><td data-col="Qué dices">&quot;Mándame INFONAVIT por WhatsApp y la revisamos.&quot;</td><td data-col="Texto en pantalla">WhatsApp 662 170 0208: INFONAVIT</td></tr><tr><td data-col="Tiempo">23–26 s</td><td data-col="Qué se ve">Fondo liso</td><td data-col="Qué dices">(sin voz)</td><td data-col="Texto en pantalla">Georgina Coronado Valenzuela · Blvd. Misión Santa Cecilia 802, Navojoa · 662 170 0208 · georginacoronado7@gmail.com · Crédito sujeto a aprobación; puedes tramitarlo directamente y sin costo · No soy parte de Infonavit ni de Fovissste</td></tr></tbody></table></div>
+<p><strong>TikTok (y Reels)</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>¿No juntas los puntos? Revisa antes de descartarlo. Mándame INFONAVIT al 662 170 0208.
+Georgina Coronado Valenzuela, Asesora Inmobiliaria · Blvd. Misión Santa Cecilia 802, Navojoa · georginacoronado7@gmail.com
+Vigente a diciembre de 2026. Crédito sujeto a aprobación. Puedes tramitarlo directamente y sin costo. No soy parte de Infonavit.
+#Navojoa #NavojoaSonora #Infonavit #CasaNueva #Sonora</pre></div>
+<p><strong>YouTube Shorts</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Título: ¿Todavía crees que te faltan puntos Infonavit?
+
+Descripción:
+Revisa tu precalificación antes de descartar tu casa.
+WhatsApp: https://wa.me/526621700208?text=INFONAVIT
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora · 662 170 0208 · georginacoronado7@gmail.com
+Vigente a diciembre de 2026. Crédito sujeto a aprobación. Puedes tramitarlo directamente y sin costo. No soy parte de Infonavit.
+#Navojoa #Infonavit #CasaNueva</pre></div></div></div></article>
+<article class="post" id="v-2"><h3>V2 · 13 de enero · &quot;¿Esperas el sorteo?&quot; · 26 s · Portada P12</h3><div class="video"><div class="tira"><figure class="pieza vertical">
+<button type="button" class="ampliar" aria-label="Ver grande: P12_portada-video-fovissste_1080x1920"><img src="img/P12_portada-video-fovissste_1080x1920.jpg" alt="Pieza P12_portada-video-fovissste_1080x1920" data-nombre="P12_portada-video-fovissste_1080x1920.jpg" loading="lazy"></button>
+<figcaption><span>Portada del video</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div><div class="tabla"><table><thead><tr><th>Tiempo</th><th>Qué se ve</th><th>Qué dices</th><th>Texto en pantalla</th></tr></thead><tbody><tr><td data-col="Tiempo">0–2 s</td><td data-col="Qué se ve">Tú, plano cercano</td><td data-col="Qué dices">&quot;Profe, ¿esperas el sorteo?&quot;</td><td data-col="Texto en pantalla">¿SORTEO FOVISSSTE?</td></tr><tr><td data-col="Tiempo">2–8 s</td><td data-col="Qué se ve">Tú</td><td data-col="Qué dices">&quot;El crédito Mi Fovissste se pide sin sorteo ni convocatoria.&quot;</td><td data-col="Texto en pantalla">Sin sorteo ni convocatoria</td></tr><tr><td data-col="Tiempo">8–15 s</td><td data-col="Qué se ve">Tú</td><td data-col="Qué dices">&quot;Entre los requisitos: estar en activo y tener 18 meses de aportaciones.&quot;</td><td data-col="Texto en pantalla">En activo + 18 meses de aportaciones</td></tr><tr><td data-col="Tiempo">15–21 s</td><td data-col="Qué se ve">Tú</td><td data-col="Qué dices">&quot;Dime primero si tu plaza es federal o estatal, para orientarte bien.&quot;</td><td data-col="Texto en pantalla">¿Federal o estatal?</td></tr><tr><td data-col="Tiempo">21–23 s</td><td data-col="Qué se ve">Tú con el celular</td><td data-col="Qué dices">&quot;Mándame FOVI.&quot;</td><td data-col="Texto en pantalla">WhatsApp 662 170 0208: FOVI</td></tr><tr><td data-col="Tiempo">23–26 s</td><td data-col="Qué se ve">Fondo liso</td><td data-col="Qué dices">(sin voz)</td><td data-col="Texto en pantalla">Georgina Coronado Valenzuela · Blvd. Misión Santa Cecilia 802, Navojoa · 662 170 0208 · georginacoronado7@gmail.com · Crédito sujeto a aprobación; puedes tramitarlo directamente y sin costo · No soy parte de Infonavit ni de Fovissste</td></tr></tbody></table></div>
+<p><strong>TikTok (y Reels)</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Fovissste se pide sin sorteo. ¿Tu plaza es federal o estatal? Mándame FOVI al 662 170 0208.
+Georgina Coronado Valenzuela, Asesora Inmobiliaria · Blvd. Misión Santa Cecilia 802, Navojoa · georginacoronado7@gmail.com
+Crédito sujeto a aprobación. Puedes tramitarlo directamente y sin costo. No soy parte de Fovissste ni del ISSSTE.
+#Navojoa #NavojoaSonora #Fovissste #Maestros #CasaNueva</pre></div>
+<p><strong>YouTube Shorts</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Título: Fovissste sin sorteo: lo primero que debes revisar
+
+Descripción:
+Estar en activo y 18 meses de aportaciones son parte de los requisitos.
+WhatsApp: https://wa.me/526621700208?text=FOVI
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora · 662 170 0208 · georginacoronado7@gmail.com
+Crédito sujeto a aprobación. Puedes tramitarlo directamente y sin costo. No soy parte de Fovissste ni del ISSSTE.
+#Fovissste #Navojoa #Maestros</pre></div></div></div></article>
+<article class="post" id="v-3"><h3>V3 · 20 de enero · Recorrido en Navojoa · 28 s · Portada P13</h3><div class="video"><div class="tira"><figure class="pieza vertical">
+<button type="button" class="ampliar" aria-label="Ver grande: P13_portada-video-casa-navojoa_1080x1920"><img src="img/P13_portada-video-casa-navojoa_1080x1920.jpg" alt="Pieza P13_portada-video-casa-navojoa_1080x1920" data-nombre="P13_portada-video-casa-navojoa_1080x1920.jpg" loading="lazy"></button>
+<figcaption><span>Portada del video</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div><p>El guion es para <strong>Nueva Valencia de Misión Santa María IV</strong>. Si la casa muestra es otra, cambiar nombre y datos por los de <code>modelos-lander.md</code>:</p>
+<ul><li>Asturias: 107.51 m², 3 recámaras, vestidor, 2 ½ baños.</li><li>Valencia: 70.19 m², 2 recámaras, 1 ½ baños.</li></ul>
+<div class="tabla"><table><thead><tr><th>Tiempo</th><th>Qué se ve</th><th>Qué dices</th><th>Texto en pantalla</th></tr></thead><tbody><tr><td data-col="Tiempo">0–2 s</td><td data-col="Qué se ve">La puerta abriéndose</td><td data-col="Qué dices">&quot;Pásale, te enseño esta casa en Navojoa.&quot;</td><td data-col="Texto en pantalla">Nueva Valencia · 86.65 m²</td></tr><tr><td data-col="Tiempo">2–8 s</td><td data-col="Qué se ve">Sala y comedor</td><td data-col="Qué dices">&quot;Tiene sala y comedor.&quot;</td><td data-col="Texto en pantalla">Sala · Comedor</td></tr><tr><td data-col="Tiempo">8–13 s</td><td data-col="Qué se ve">Cocina</td><td data-col="Qué dices">&quot;Esta es la cocina.&quot;</td><td data-col="Texto en pantalla">Cocina</td></tr><tr><td data-col="Tiempo">13–20 s</td><td data-col="Qué se ve">Estancia, recámara, baño</td><td data-col="Qué dices">&quot;Cuenta con estancia, dos recámaras y baño y medio.&quot;</td><td data-col="Texto en pantalla">Estancia · 2 recámaras · 1 ½ baños</td></tr><tr><td data-col="Tiempo">20–25 s</td><td data-col="Qué se ve">Tú en la fachada</td><td data-col="Qué dices">&quot;Está en Misión Santa María IV. ¿La quieres conocer? Mándame CASA.&quot;</td><td data-col="Texto en pantalla">WhatsApp 662 170 0208: CASA</td></tr><tr><td data-col="Tiempo">25–28 s</td><td data-col="Qué se ve">Fondo liso</td><td data-col="Qué dices">(sin voz)</td><td data-col="Texto en pantalla">Georgina Coronado Valenzuela · Blvd. Misión Santa Cecilia 802, Navojoa · 662 170 0208 · georginacoronado7@gmail.com · Muebles, decoración y equipamiento pueden no estar incluidos · No soy parte de Infonavit ni de Fovissste</td></tr></tbody></table></div>
+<p><strong>TikTok (y Reels)</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Recorrido rápido: Nueva Valencia en Misión Santa María IV, Navojoa. Mándame CASA al 662 170 0208.
+Georgina Coronado Valenzuela, Asesora Inmobiliaria · Blvd. Misión Santa Cecilia 802, Navojoa · georginacoronado7@gmail.com
+Muebles y equipamiento de muestra pueden no estar incluidos. Disponibilidad y características sujetas a confirmación.
+#Navojoa #NavojoaSonora #CasasEnNavojoa #CasaNueva #Sonora</pre></div>
+<p><strong>YouTube Shorts</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Título: Casa nueva en Navojoa: recorrido Nueva Valencia
+
+Descripción:
+2 plantas, 86.65 m² de construcción, 2 recámaras y 1 ½ baños en Misión Santa María IV.
+WhatsApp: https://wa.me/526621700208?text=CASA
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora · 662 170 0208 · georginacoronado7@gmail.com
+Muebles y equipamiento de muestra pueden no estar incluidos. Disponibilidad y características sujetas a confirmación.
+#Navojoa #CasaNueva #CasasEnNavojoa</pre></div></div></div></article>
+<article class="post" id="v-4"><h3>V4 · 27 de enero · Tres preguntas · 24 s · Portada P14</h3><div class="video"><div class="tira"><figure class="pieza vertical">
+<button type="button" class="ampliar" aria-label="Ver grande: P14_portada-video-3-preguntas_1080x1920"><img src="img/P14_portada-video-3-preguntas_1080x1920.jpg" alt="Pieza P14_portada-video-3-preguntas_1080x1920" data-nombre="P14_portada-video-3-preguntas_1080x1920.jpg" loading="lazy"></button>
+<figcaption><span>Portada del video</span><button type="button" class="bajar">Descargar</button></figcaption></figure></div><div><div class="tabla"><table><thead><tr><th>Tiempo</th><th>Qué se ve</th><th>Qué dices</th><th>Texto en pantalla</th></tr></thead><tbody><tr><td data-col="Tiempo">0–2 s</td><td data-col="Qué se ve">Tú, plano cercano</td><td data-col="Qué dices">&quot;¿No sabes qué crédito te toca?&quot;</td><td data-col="Texto en pantalla">¿QUÉ CRÉDITO TE TOCA?</td></tr><tr><td data-col="Tiempo">2–7 s</td><td data-col="Qué se ve">Un dedo</td><td data-col="Qué dices">&quot;Uno: ¿dónde cotizas?&quot;</td><td data-col="Texto en pantalla">1. ¿Dónde cotizas?</td></tr><tr><td data-col="Tiempo">7–12 s</td><td data-col="Qué se ve">Dos dedos</td><td data-col="Qué dices">&quot;Dos: ¿más o menos cuánto ganas?&quot;</td><td data-col="Texto en pantalla">2. ¿Cuánto ganas, aprox.?</td></tr><tr><td data-col="Tiempo">12–17 s</td><td data-col="Qué se ve">Tres dedos</td><td data-col="Qué dices">&quot;Tres: ¿ya tienes casa o un crédito?&quot;</td><td data-col="Texto en pantalla">3. ¿Ya tienes casa o crédito?</td></tr><tr><td data-col="Tiempo">17–21 s</td><td data-col="Qué se ve">Tú con el celular</td><td data-col="Qué dices">&quot;Con eso empezamos. Mándame CREDITO.&quot;</td><td data-col="Texto en pantalla">WhatsApp 662 170 0208: CREDITO</td></tr><tr><td data-col="Tiempo">21–24 s</td><td data-col="Qué se ve">Fondo liso</td><td data-col="Qué dices">(sin voz)</td><td data-col="Texto en pantalla">Georgina Coronado Valenzuela · Blvd. Misión Santa Cecilia 802, Navojoa · 662 170 0208 · georginacoronado7@gmail.com · Crédito sujeto a aprobación; puedes tramitarlo directamente y sin costo · No soy parte de Infonavit ni de Fovissste</td></tr></tbody></table></div>
+<p><strong>TikTok (y Reels)</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Tres preguntas para saber por dónde empezar. Mándame CREDITO al 662 170 0208.
+Georgina Coronado Valenzuela, Asesora Inmobiliaria · Blvd. Misión Santa Cecilia 802, Navojoa · georginacoronado7@gmail.com
+Crédito sujeto a aprobación. Puedes tramitarlo directamente y sin costo; mi orientación es gratuita y opcional.
+#Navojoa #NavojoaSonora #CreditoHipotecario #CasaNueva #Sonora</pre></div>
+<p><strong>YouTube Shorts</strong></p>
+<div class="copiable"><button type="button" class="copiar">Copiar texto</button><pre>Título: ¿Qué crédito de vivienda te toca? 3 preguntas
+
+Descripción:
+Dónde cotizas, cuánto ganas y si ya tienes casa o crédito.
+WhatsApp: https://wa.me/526621700208?text=CREDITO
+Georgina Coronado Valenzuela, Asesora Inmobiliaria
+Blvd. Misión Santa Cecilia 802, Navojoa, Sonora · 662 170 0208 · georginacoronado7@gmail.com
+Crédito sujeto a aprobación. Puedes tramitarlo directamente y sin costo; mi orientación es gratuita y opcional.
+#CreditoHipotecario #Navojoa #CasaNueva</pre></div></div></div></article></section>
+<section id="requisitos"><div class="sec-cab"><span class="sec-num">06</span><h2>Créditos 2027: lo que se puede decir</h2></div>
+<p class="lead">Lo que se puede decir hoy de cada crédito, con su fuente. Ninguna publicación promete aprobación, montos ni “sin enganche”.</p>
+<div class="creditos">
+<article><h3>Infonavit</h3><ul>
+<li><span class="est hoy">Vigente a dic-2026</span> El director de Infonavit declaró que ya no se piden los <b>1,080 puntos</b>. El portal ya no pide una cifra de puntos en sus requisitos.</li>
+<li><span class="est hoy">Vigente a dic-2026</span> Toma en cuenta edad, salario, ahorro en la Subcuenta de Vivienda y 3 bimestres de cotización continua.</li>
+<li><span class="est hoy">Vigente a dic-2026</span> Plazo de 1 a 30 años; edad más plazo hasta 70 años (hombres) y 75 (mujeres).</li>
+<li><span class="est hoy">Vigente a dic-2026</span> Tasa fija de 3.69% a 10.45% según salario; hasta $2,935,002.35 según capacidad de pago.</li>
+<li><span class="est hoy">Vigente a dic-2026</span> Desde 2025 el Buró no cambia el monto, salvo casos muy específicos.</li>
+<li><span class="est hoy">Vigente a dic-2026</span> Curso “Saber más para decidir mejor” (el módulo de Educación Financiera es obligatorio).</li>
+<li><span class="est rev">Por confirmar</span> Documentos: acta de nacimiento, identificación, CURP, Cédula de Identificación Fiscal, constancia del curso, solicitud, avalúo, estado de cuenta del vendedor y avisos de retención del patrón.</li>
+</ul></article>
+<article><h3>Fovissste</h3><ul>
+<li><span class="est hoy">Vigente a dic-2026</span> Trabajador en activo con <b>18 meses</b> de aportaciones (continuos o interrumpidos), sin trámite de pensión por invalidez o retiro.</li>
+<li><span class="est hoy">Vigente a dic-2026</span> Inscripción continua, <b>sin sorteo ni convocatoria</b>.</li>
+<li><span class="est ok">Confirmado 2027</span> Créditos en pesos con tasa de 8%, 8.25% u 8.5% según salario, Buró y antigüedad. Se aplica cuando Fovissste actualice sus sistemas.</li>
+<li><span class="est ok">Confirmado 2027</span> Monto en pesos de $203,274.54 a $1,854,434.44; cada quien según su caso.</li>
+<li><span class="est hoy">Vigente a dic-2026</span> La casa debe estar terminada, con servicios y avalúo registrado.</li>
+<li><span class="est hoy">Vigente a dic-2026</span> Documentos: CURP, identificación, comprobante de domicilio, Constancia de Situación Fiscal, constancia de servicio, estado de cuenta de Afore, talón de pago y solicitud.</li>
+<li><span class="est rev">Por confirmar</span> Quien cotiza en Isssteson (empleados del Estado de Sonora) tiene otro fondo. Preguntar si la plaza es federal o estatal.</li>
+</ul></article>
+<article><h3>Hipotecario bancario</h3><ul>
+<li><span class="est rev">Por confirmar</span> Requisitos, tasa y enganche cambian por banco. La campaña no publica cifras.</li>
+<li><span class="est hoy">Vigente a dic-2026</span> Suele haber enganche, avalúo, investigación, notaría y comisión por apertura. Comparar por CAT en el simulador de Condusef.</li>
+<li><span class="est hoy">Vigente a dic-2026</span> Se puede combinar con instituto: Cofinavit, Fovissste para Todos o Unidos.</li>
+</ul><h4>Valores 2027</h4><ul>
+<li><span class="est ok">Confirmado 2027</span> Salario mínimo: $348.12 diarios.</li>
+<li><span class="est rev">Por confirmar</span> UMA 2027: se espera hacia el 7 de enero (hoy $117.31).</li>
+</ul></article>
+</div>
+<div class="caja"><h3>Reglas de publicidad que ya cumplen los textos (NOM-247-SE-2021)</h3>
+<ul><li>Cada anuncio lleva nombre, domicilio, teléfono y correo.</li><li>Sin logos de Infonavit ni Fovissste, y sin presentarse como parte de ellos.</li><li>Se aclara que el crédito se puede tramitar directamente y que la orientación es gratuita y opcional.</li><li>Sin promesas de aprobación, montos, “sin enganche” ni superlativos.</li><li>Las imágenes de casas llevan la leyenda de imagen ilustrativa.</li></ul></div>
+<p class="fuentes">Fuentes consultadas el 9 de diciembre de 2026: <a href="https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/derechohabientes/quiero_credito/quiero_comprar/" target="_blank" rel="noopener">Infonavit, Quiero comprar</a> · <a href="https://www.gob.mx/presidencia/articulos/version-estenografica-vivienda-para-el-bienestar-en-tuxtla-gutierrez-chiapas" target="_blank" rel="noopener">Presidencia, 8-nov-2026</a> · <a href="https://dof.gob.mx/nota_detalle.php?codigo=5806134&fecha=01/12/2026" target="_blank" rel="noopener">DOF, programa Fovissste 2027</a> · <a href="https://fovissste.gob.mx/credito/credito-tradicional-fovissste/" target="_blank" rel="noopener">Fovissste, crédito tradicional</a> · <a href="https://www.gob.mx/stps/prensa/salario-minimo-aumenta-10-5-en-2027-y-alcanza-10-588-pesos-mensuales-avanza-la-recuperacion-del-poder-adquisitivo?idiom=es-MX" target="_blank" rel="noopener">STPS, salario mínimo 2027</a> · <a href="https://dof.gob.mx/nota_detalle.php?codigo=5646251&fecha=22/03/2022" target="_blank" rel="noopener">NOM-247</a></p></section>
+<section id="indicadores"><div class="sec-cab"><span class="sec-num">07</span><h2>Cómo medir y qué hacer si no se llega</h2></div><div class="caja"><p>Metas <strong>acumuladas</strong> (supuestos). Anotar cada domingo.</p>
+<div class="tabla"><table><thead><tr><th>Corte</th><th>Conversaciones</th><th>Precalificaciones</th><th>Visitas</th><th>Expedientes</th><th>Días con publicación</th></tr></thead><tbody><tr><td data-col="Corte">10-ene</td><td data-col="Conversaciones">3</td><td data-col="Precalificaciones">1</td><td data-col="Visitas">0</td><td data-col="Expedientes">0</td><td data-col="Días con publicación">3</td></tr><tr><td data-col="Corte">17-ene</td><td data-col="Conversaciones">7</td><td data-col="Precalificaciones">3</td><td data-col="Visitas">1</td><td data-col="Expedientes">0</td><td data-col="Días con publicación">6</td></tr><tr><td data-col="Corte">24-ene</td><td data-col="Conversaciones">11</td><td data-col="Precalificaciones">6</td><td data-col="Visitas">2</td><td data-col="Expedientes">1</td><td data-col="Días con publicación">9</td></tr><tr><td data-col="Corte">31-ene</td><td data-col="Conversaciones">15</td><td data-col="Precalificaciones">8</td><td data-col="Visitas">3</td><td data-col="Expedientes">1</td><td data-col="Días con publicación">12</td></tr></tbody></table></div>
+<p>Anotar además: palabra clave, municipio y cómo se enteró cada contacto.</p>
+<h3>Si no se llega (revisar cada domingo; el corte fuerte es el 18)</h3>
+<div class="tabla"><table><thead><tr><th>Dónde se atora</th><th>Qué hacer</th></tr></thead><tbody><tr><td data-col="Dónde se atora">Pocas conversaciones</td><td data-col="Qué hacer">Compartir en más grupos de Navojoa que lo permitan, contestar todos los comentarios y pedir a familiares que compartan</td></tr><tr><td data-col="Dónde se atora">Una palabra trae casi todo</td><td data-col="Qué hacer">Repetir esa pieza y mover a su favor las repeticiones de la semana 4</td></tr><tr><td data-col="Dónde se atora">Los videos no traen mensajes</td><td data-col="Qué hacer">Cambiar los primeros 2 segundos por la pregunta que más le hacen sus clientes</td></tr><tr><td data-col="Dónde se atora">Llegan contactos de fuera de Navojoa</td><td data-col="Qué hacer">Anotar el municipio; si Obregón trae más de lo esperado, repetir P06 en febrero</td></tr></tbody></table></div>
+<p><strong>Con orgánico puede no alcanzarse la meta en cuatro semanas.</strong> Si al 24 de enero hay menos de 6 conversaciones, lo honesto es recorrer la meta a febrero y sumar presencia en Misión Santa María IV los fines de semana.</p>
+<p>Con pocos casos (menos de 10 por palabra) no conviene sacar conclusiones.</p></div><div class="caja"><h3>Lo que esta campaña no resuelve</h3><ul><li><strong>No garantiza ventas.</strong> En un mes se espera abrir conversaciones; varias maduran después.</li><li><strong>No hay datos propios</strong> de público, horarios ni conversión. Todo eso es hipótesis.</li><li><strong>El alcance orgánico es limitado</strong>, más en cuentas nuevas.</li><li><strong>Cd. Obregón queda en segundo plano:</strong> una sola publicación, en proporción a su 10 % del mercado.</li><li><strong>No cubre Misión de Salvatierra</strong> (sin datos de modelos) ni los desarrollos vendidos.</li><li><strong>El crédito hipotecario bancario queda en lo general:</strong> cada banco tiene requisitos propios que no se verificaron.</li><li><strong>No es asesoría legal</strong> sobre la NOM-247 ni sobre protección de datos.</li></ul></div></section>
+</main>
+<footer>Campaña preparada para Georgina Coronado Valenzuela, Asesora Inmobiliaria · diciembre de 2026<br>Preparado por LoboSoft</footer>
+<dialog id="visor" aria-label="Imagen ampliada"><img alt="Vista ampliada"><p>Toca para cerrar · En el celular, mantén presionada la imagen para guardarla</p></dialog>
+<script>
+
+document.addEventListener('click',async e=>{
+  const c=e.target.closest('.copiar');
+  if(c){const t=c.parentElement.querySelector('pre').textContent;let ok=true;
+    try{await navigator.clipboard.writeText(t);}catch(err){ok=false;}
+    if(!ok){const r=document.createRange();r.selectNodeContents(c.parentElement.querySelector('pre'));const s=getSelection();s.removeAllRanges();s.addRange(r);}
+    c.textContent=ok?'Copiado':'Texto seleccionado: cópialo';c.classList.add('hecho');setTimeout(()=>{c.textContent='Copiar texto';c.classList.remove('hecho');},2200);return;}
+  const b=e.target.closest('.bajar');
+  if(b){const i=b.closest('figure').querySelector('img');const l=document.createElement('a');l.href=i.src;l.download=i.dataset.nombre;document.body.append(l);l.click();l.remove();return;}
+  const d=document.getElementById('visor');
+  const a=e.target.closest('.ampliar');
+  if(a){d.querySelector('img').src=a.querySelector('img').src;d.showModal();}else if(d.open){d.close();}
+});
+document.querySelectorAll('input[data-k]').forEach(x=>{const k='georgina-ene27-'+x.dataset.k;
+  try{x.checked=localStorage.getItem(k)==='1';x.addEventListener('change',()=>{try{localStorage.setItem(k,x.checked?'1':'0');}catch(e){}});}catch(e){}});
+</script>
+</body></html>
